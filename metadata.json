@@ -1,0 +1,11 @@
+{
+  "name": "Links",
+  "description": "Správce odkazů aplikací Links pro rychlou a moderní práci s odkazy.",
+  "requestFramePermissions": [
+    "clipboard-read",
+    "clipboard-write"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
